@@ -21,7 +21,7 @@ Always on top. Always ready.
 **1. Clone and install dependencies**
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/jaeeun-us/ENassistant
 cd english-translation-module
 pip install -r requirements.txt
 ```
